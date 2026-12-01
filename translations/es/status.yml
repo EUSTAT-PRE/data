@@ -17,9 +17,7 @@ disaggregation_status_by_field: 'Desagregación por %field'
 not_specified: No se especifica
 reported: Informado
 description: |
-  El progreso de los indicadores y las metas de la Agenda 2030 se evalúa de forma continua; el resultado de este seguimiento está accesible en la página correspondiente a cada uno de los 17 Objetivos.
-  
-  Este apartado resume los resultados de esa evaluación continua, para describir el avance realizado en la consecución de los Objetivos de Desarrollo Sostenible en la Comunidad Autónoma del País Vasco.
+  El progreso de los indicadores y las metas de la Agenda 2030 se evalúa de forma continua; el resultado de este seguimiento está accesible en la página correspondiente a cada uno de los 17 Objetivos. Este apartado resume los resultados de esa evaluación continua, para describir el avance realizado en la consecución de los Objetivos de Desarrollo Sostenible en la Comunidad Autónoma del País Vasco.
   
   Para saber más sobre el procedimiento de evaluación del progreso, ver <a href="BASEURL/es/metodologia/">Medición del progreso en los Objetivos de Desarrollo Sostenible</a>.
   
@@ -55,9 +53,9 @@ print_page: Imprimir estadísticas de progreso
 # Etiquetas del informe de progreso por objetivo (progrestatus-objetivos)
 view_goal: Ver objetivo
 goals_report: Progreso de objetivos
-goals_report_desc: Presenta el grado de progreso de cada uno de los 17 Objetivos de Desarrollo Sostenible, y haciendo clic en la imagen de cada objetivo se pueden ver los datos de avance de las metas y los indicadores del objetivo.
+goals_report_desc: Se presenta el grado de progreso de cada uno de los 17 Objetivos de Desarrollo Sostenible, y haciendo clic en la imagen de cada objetivo se pueden ver los datos de avance de las metas y los indicadores del objetivo.
 indicators_report: Progreso de indicadores
-indicators_report_desc: Muestra el número de indicadores que se encuentran en los diferentes estados de progreso y permite visualizar datos por objetivos, yendo al detalle.
+indicators_report_desc: Se muestra el número de indicadores que se encuentran en los diferentes estados de progreso y permite visualizar datos por objetivos, yendo al detalle.
 targets_report: Progreso de metas
-targets_report_desc: Muestra el número de metas, de entre las 169 que componen la Agenda 2030, que se encuentran en los diferentes estados de progreso y, yendo al detalle, permite visualizar los datos por objetivo.
+targets_report_desc: Se muestra el número de metas, de entre las 169 que componen la Agenda 2030, que se encuentran en los diferentes estados de progreso y, yendo al detalle, permite visualizar los datos por objetivo.
 detail_by_goal: Detalle por objetivo
