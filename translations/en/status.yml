@@ -22,12 +22,6 @@ description: |
 
   This section provides an overview of the results of that assessment, describing the progress made towards achieving the Sustainable Development Goals in the Autonomous Community of the Basque Country.
 
-  - Goal Progress: the status of each of the 17 Sustainable Development Goals is presented. By selecting a specific Goal, information on the progress of its associated targets and indicators can be accessed.
-
-  - Target Progress: the distribution of the 169 targets of the 2030 Agenda across the different progress categories is presented. A more detailed breakdown by Goal is also available.
-
-  - Indicator Progress: the distribution of indicators across the different progress categories is presented. A more detailed breakdown by Goal is also available
-
   To learn more about the methodology used to assess progress, see <a href="BASEURL/en/metodologia/">Measuring Progress on the Sustainable Development Goals</a>.
 
 progress_status: <b>Progress</b>
@@ -63,6 +57,9 @@ print_page: Print progress statistics
 # Labels for the per-goal progress report (progrestatus-objetivos)
 view_goal: View goal
 goals_report: Goal progress
+goals_report_desc: The status of each of the 17 Sustainable Development Goals is presented. By selecting a specific Goal, information on the progress of its associated targets and indicators can be accessed.
 indicators_report: Indicator progress
+indicators_report_desc: The distribution of indicators across the different progress categories is presented. A more detailed breakdown by Goal is also available.
 targets_report: Target progress
+targets_report_desc: The distribution of the 169 targets of the 2030 Agenda across the different progress categories is presented. A more detailed breakdown by Goal is also available.
 detail_by_goal: Detail by goal
