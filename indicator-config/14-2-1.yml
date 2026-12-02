@@ -31,5 +31,11 @@ progress_calculation_options:
   - progress_boolean: true
 reporting_status: complete
 sort: ''
+sources:
+  - organisation: FUENTE.AZTI
+    periodicity: FUENTE.FREQ_A
+    url: FUENTE.AZTI_url
+    url_text: FUENTE.AZTI
+    logo: FUENTE.AZTI_logo
 standalone: false
 tags: []
