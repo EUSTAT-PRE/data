@@ -10084,6 +10084,41 @@
       "title": "Estrategia nazional antolatua abian dago gazteen enplegurako, estrategia independente gisa edo enplegurako estrategia nazional baten parte gisa"
     },
     {
+      "path": "14-2-1/data.csv",
+      "name": "14-2-1",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Urtea"
+          },
+          {
+            "name": "Units",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Logikoa (1 = Bai, -1 = Ez)",
+                ""
+              ]
+            },
+            "title": "Unitatea"
+          },
+          {
+            "name": "Value",
+            "type": "integer",
+            "title": "Balioa"
+          }
+        ]
+      },
+      "title": "Itsas eremuak kudeatzeko ekosistemetan oinarritutako ikuspegiak aplikatzen dituzten herrialdeen kopurua"
+    },
+    {
       "path": "8-a-1/data.csv",
       "name": "8-a-1",
       "profile": "tabular-data-resource",
@@ -17234,30 +17269,6 @@
         ]
       },
       "title": "Lan-eskubideen betetze-maila nazionala (elkartzeko askatasuna eta negoziazio kolektiboa), Lanaren Nazioarteko Erakundearen (LANE) testu-iturrien eta barne-legediaren arabera, sexuaren eta migrazio-estatusaren arabera banakatuta"
-    },
-    {
-      "path": "14-2-1/data.csv",
-      "name": "14-2-1",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "number",
-            "title": "Urtea"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Balioa"
-          }
-        ]
-      },
-      "title": "Itsas eremuak kudeatzeko ekosistemetan oinarritutako ikuspegiak aplikatzen dituzten herrialdeen kopurua"
     },
     {
       "path": "11-2-1/data.csv",
