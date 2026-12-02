@@ -62,7 +62,7 @@ OCDE: Organización para la Cooperación y Desarrollo Económico (OCDE)
 ONU: Organización de Naciones Unidas (ONU)
 IGN: Instituto Geográfico Nacional
 CSIC: Consejo Superior de Investigaciones Científicas (CSIC)
-
+AZTI: Fundación Azti
 
 
 # OPERACION
@@ -335,7 +335,7 @@ Euskadi_gazte_emantzipazioa_url: https://www.euskadi.eus/planes-proyectos-juvent
 Euskadi_enplegua_url : https://www.euskadi.eus/planes-informes-planificacion-innovacion-empleo/web01-s2enple/es/
 Euskadi_Hezkuntza_url: https://www.euskadi.eus/gobierno-vasco/departamento-educacion/
 Euskadi_gardena_url: https://www.gardena.euskadi.eus/inicio/
-
+AZTI_url: https://www.azti.es
 
 
 
@@ -360,7 +360,9 @@ OMS_logo: '/assets/img/fuentes/OMS.png'
 KBA_logo: '/assets/img/fuentes/KBA.png'
 ELIKA_logo: '/assets/img/fuentes/Elika.png'
 elankidetza_logo: '/assets/img/fuentes/Elankidetza.png'
-  
+AZTI_logo: '/assets/img/fuentes/Azti.png'
+
+ 
 # FRECUENCIA
 
 FREQ_A: Anual
