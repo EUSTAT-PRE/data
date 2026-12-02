@@ -1,25 +1,36 @@
-# Metadatos nacionales (ficha metodológica)
+ # Metadatos nacionales (ficha metodológica)
  
-indicador_disponible: GRAFICO.nodisponible
+indicador_disponible: >-
+  GRAFICO.14-2-1-titulo
 
-# objetivo_global: objetivo_largo.14-titulo
-# meta_global: meta_largo.14-2-titulo
+objetivo_global: objetivo_largo.14-titulo
+meta_global: meta_largo.14-2-titulo
 #  indicador_onu_global: indicador_largo.14-2-1-titulo
 
+definicion: >-
 
-definicion:
+  Balio logikoa, adierazten duena ea ekosistemetan oinarritutako ikuspegiak aplikatzen diren itsas eremuak kudeatzeko.
 
-formula:
+formula: |
 
-desagregacion: 
+  $$EOI^{t} = \begin{cases}  1 & \text{Ekosistemetan oinarritutako ikuspegiak aplikatu dira 𝑡 urtean} \\ -1 & \text{Ekosistemetan oinarritutako ikuspegiak ez dira aplikatu 𝑡 urtean} \end{cases} $$
 
-periodicidad:  
 
-observaciones:
+desagregacion: >-
 
+observaciones: |
+
+  Itsas eremuen kudeaketari ikuspegi ekosistemikoa aplikatzen hasi zitzaion Itsas Ingurunea Babesteko abenduaren 29ko 41/2010 Legea indarrean sartu zenean. Lege horren helburua da bermatzea itsasoan egiten diren giza jarduerek ez dutela arriskuan jartzen itsas ekosistemen kontserbazioa. Informazio gehiago '<a href="https://www.miteco.gob.es/eu/costas/temas/proteccion-medio-marino/ordenacion-del-espacio-maritimo.html">Trantsizio ekologikorako eta erronka demografikorako Ministerioan</a> '  
+
+  Aztik '<a href="https://aztidata.es/EB-MSP/">Ecosystem-based Marine Spatial Planning Assessment tool</a> ' ebaluazio tresna garatu du, 130 adierazleren bidez itsas eremuen kudeaketa ebaluatzeko. Informazio gehiago '<a href="https://www.nature.com/articles/s43247-024-01975-7">hemen</a> '
+
+
+periodicidad: FUENTE.FREQ_A
+texto_oceca: FUENTE.oceca
 
 
  # Metadatos mundiales (Descripción del indicador)  
+
 
 justificacion_global: |
   Ozeanoak sistema globalaren zati garrantzitsua dira, eta lurreko azaleraren % 70 baino gehiago 
@@ -35,10 +46,15 @@ justificacion_global: |
   Iturria: Nazio Batuen Estatistika Sekzioa 
 
 
-dato_global:
 
-indicador_meta_enlace: >- 
-  <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-14-02-01.pdf">Metadatuak 14-2-1.pdf</a> (ingelesez bakarrik)
+dato_global: >- 
+
+
+comparabilidad: >-
+  EAEn eskuragarri dagoen adierazleak Nazio Batuen adierazlearen metadatuak betetzen ditu.
+
+indicador_meta_enlace: '<a href="https://unstats.un.org/sdgs/metadata/files/Metadata-14-02-01.pdf">Metadatuak 14-2-1.pdf</a> (ingelesez bakarrik)'
+
 
 national_data_updated_date: ''
 national_metadata_updated_date: ''
