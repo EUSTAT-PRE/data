@@ -62,6 +62,7 @@ ONU: United Nations Organization (UN)
 IGN: National Geographic Institute
 KBA: Key Biodiversity Areas Secretariat
 CSIC: Consejo Superior de Investigaciones Científicas (CSIC)
+AZTI: Azti Foundation
 
 # OPERATION
 
@@ -195,6 +196,7 @@ INE_icv: Quality of Life Indicators
 elankidetza_ataria: Basque public cooperation portal
 Euskadi_Hezkuntza: Department of Education
 Euskadi_gardena: Transparency and Data Visualization Portal
+
 
 
 # URL
@@ -332,6 +334,7 @@ Euskadi_gazte_emantzipazioa_url: https://www.euskadi.eus/planak-egitasmoak-gazte
 Euskadi_enplegua_url: https://www.euskadi.eus/planak-txostenak-plangintza-berrikuntza-enpleguan/web01-s2enple/eu/
 Euskadi_Hezkuntza_url: https://www.euskadi.eus/eusko-jaurlaritza/hezkuntza-saila/
 Euskadi_gardena_url: https://www.gardena.euskadi.eus/hasiera/
+AZTI_url: https://www.azti.es/en/
 
 
 # LOGOS
@@ -356,7 +359,9 @@ OMS_logo: '/assets/img/fuentes/OMS.png'
 KBA_logo: '/assets/img/fuentes/KBA.png' 
 ELIKA_logo: '/assets/img/fuentes/Elika.png'
 elankidetza_logo: '/assets/img/fuentes/Elankidetza.png'
-  
+AZTI_logo: '/assets/img/fuentes/Azti.png'
+
+
 # FRECUENCY
 
 FREQ_A: Annual
