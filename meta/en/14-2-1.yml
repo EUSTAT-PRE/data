@@ -1,25 +1,36 @@
-# Metadatos nacionales (ficha metodológica)
+ # Metadatos nacionales (ficha metodológica)
  
-indicador_disponible: GRAFICO.nodisponible
+indicador_disponible: >-
+  GRAFICO.14-2-1-titulo
 
-# objetivo_global: objetivo_largo.14-titulo
-# meta_global: meta_largo.14-2-titulo
+objetivo_global: objetivo_largo.14-titulo
+meta_global: meta_largo.14-2-titulo
 #  indicador_onu_global: indicador_largo.14-2-1-titulo
 
+definicion: >-
 
-definicion:
+  Logical value indicating whether ecosystem-based approaches are applied to manage marine areas. 
 
-formula:
+formula: |
 
-desagregacion: 
+  $$EBA^{t} = \begin{cases}  1 & \text{Ecosystem-based approaches are applied in year 𝑡} \\ -1 & \text{Ecosystem-based approaches are not applied in year 𝑡} \end{cases} $$
 
-periodicidad:  
 
-observaciones:
+desagregacion:
 
+observaciones: |
+
+  The application of an ecosystem-based approach to the management of marine areas began with the entry into force of Law 41/2010, of December 29, on the Protection of the Marine Environment, which aims to ensure that human activities at sea do not compromise the conservation of marine ecosystems. More information: '<a href="https://www.miteco.gob.es/es/costas/temas/proteccion-medio-marino/ordenacion-del-espacio-maritimo.html">Ministry for Ecological Transition and Demographic Challenge</a>'
+
+
+  Azti has developed the '<a href="https://aztidata.es/EB-MSP/">Ecosystem-based Marine Spatial Planning Assessment tool</a>' to evaluate the management of marine areas using 130 indicators. More information '<a href="https://www.nature.com/articles/s43247-024-01975-7">here</a>'
+
+periodicidad: FUENTE.FREQ_A
+texto_oceca: FUENTE.oceca
 
 
  # Metadatos mundiales (Descripción del indicador)  
+
 
 justificacion_global: |
   Oceans are an important part of the global system and covering more than 70 per cent of the Earth’s 
@@ -32,9 +43,11 @@ justificacion_global: |
 
   Source: United Nations Statistics Division 
 
-dato_global:
+dato_global: >- 
 
-indicador_meta_enlace: >- 
-  <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-14-02-01.pdf">Metadata 14-2-1.pdf</a> 
+ 
+comparabilidad: >-
+  The available indicator complies with United Nations metadata.
 
+indicador_meta_enlace: '<a href="https://unstats.un.org/sdgs/metadata/files/Metadata-14-02-01.pdf">Metadata 14-2-1.pdf</a>'
 
