@@ -116,7 +116,7 @@ meta,goal,status,score
 13-a,13,notapplicable,
 13-b,13,notapplicable,
 14-1,14,notstarted,
-14-2,14,notstarted,
+14-2,14,significant_progress,5.0
 14-3,14,no_progress,-0.0723769
 14-4,14,notstarted,
 14-5,14,significant_progress,5.0

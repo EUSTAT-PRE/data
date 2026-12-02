@@ -1,8 +1,8 @@
 goal,status,count,percentage,total
-overall,significant_progress,67,39.64497041420118,169
+overall,significant_progress,68,40.23668639053255,169
 overall,significant_deterioration,15,8.875739644970414,169
 overall,moderate_progress,20,11.834319526627219,169
-overall,notstarted,39,23.076923076923077,169
+overall,notstarted,38,22.485207100591715,169
 overall,moderate_deterioration,10,5.9171597633136095,169
 overall,notapplicable,8,4.733727810650888,169
 overall,noevaluado,5,2.9585798816568047,169
@@ -60,9 +60,9 @@ overall,no_progress,5,2.9585798816568047,169
 13,moderate_progress,1,20.0,5
 13,significant_progress,2,40.0,5
 13,notapplicable,2,40.0,5
-14,notstarted,8,80.0,10
+14,notstarted,7,70.0,10
+14,significant_progress,2,20.0,10
 14,no_progress,1,10.0,10
-14,significant_progress,1,10.0,10
 15,moderate_deterioration,1,8.333333333333332,12
 15,significant_progress,3,25.0,12
 15,no_progress,1,8.333333333333332,12

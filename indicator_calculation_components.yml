@@ -3799,8 +3799,8 @@
       score-i: null
       target_variant: sin_target
 '14':
-  progress_status-o: moderate_progress
-  score-o: 2.46381155
+  progress_status-o: significant_progress
+  score-o: 3.3092077
   14-1:
     progress_status-m: notstarted
     score-m: null
@@ -3809,12 +3809,25 @@
       score-i: null
       target_variant: sin_target
   14-2:
-    progress_status-m: notstarted
-    score-m: null
+    progress_status-m: significant_progress
+    score-m: 5.0
     14-2-1:
-      progress_status: notstarted
-      score-i: null
-      target_variant: sin_target
+      14-2-1 / BOOL_YES_NO:
+        base_value: null
+        base_year: null
+        current_value: null
+        current_year: null
+        direction: 1
+        limit: null
+        progress_value: null
+        score-s: 5.0
+        sign: 1
+        status: significant_progress
+        target: null
+        target_year: 2030.0
+      progress_status: significant_progress
+      score-i: 5.0
+      target_variant: con_target
   14-3:
     progress_status-m: no_progress
     score-m: -0.0723769
