@@ -26,9 +26,7 @@ national_geographical_coverage: ''
 page_content: ''
 permalink: ''
 precision: []
-auto_progress_calculation: true
-progress_calculation_options:
-  - direction: negative
+progress_status: noevaluado
 reporting_status: complete
 sort: ''
 sources: 
