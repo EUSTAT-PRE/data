@@ -2967,21 +2967,8 @@
       score-i: null
       target_variant: sin_target
     10-7-4:
-      10-7-4:
-        base_value: 3.9
-        base_year: 2015.0
-        current_value: 56.8
-        current_year: 2022.0
-        direction: -1
-        limit: null
-        progress_value: -0.4661668295
-        score-s: -5.0
-        sign: 1
-        status: significant_deterioration
-        target: null
-        target_year: 2030.0
-      progress_status: significant_deterioration
-      score-i: -5.0
+      progress_status: noevaluado
+      score-i: null
       target_variant: sin_target
   10-a:
     progress_status-m: notstarted
