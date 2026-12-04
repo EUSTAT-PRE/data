@@ -2,8 +2,8 @@
  
 indicador_disponible: GRAFICO.10-7-4-titulo
 
-# objetivo_global: objetivo_largo.10-titulo
-# meta_global: meta_largo.10-7-titulo
+objetivo_global: objetivo_largo.10-titulo
+meta_global: meta_largo.10-7-titulo
 #  indicador_onu_global: indicador_largo.10-7-4-titulo
 
 definicion: >- 
@@ -72,6 +72,10 @@ justificacion_global: |
   población total.
 
   Fuente: División de Estadísticas de las Naciones Unidas
+
+comparabilidad: 
+
+  El indicador disponible no cumple con los metadatos del indicador de Naciones Unidas, pero aporta información similar.
 
 dato_global: >- 
 
