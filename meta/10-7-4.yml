@@ -2,8 +2,8 @@
  
 indicador_disponible: GRAFICO.10-7-4-titulo
 
-# objetivo_global: objetivo_largo.10-titulo
-# meta_global: meta_largo.10-7-titulo
+objetivo_global: objetivo_largo.10-titulo
+meta_global: meta_largo.10-7-titulo
 #  indicador_onu_global: indicador_largo.10-7-4-titulo
 
 definicion: >- 
@@ -33,7 +33,7 @@ texto_oceca: FUENTE.oceca
 observaciones:
 
   Kontuan izan behar da Espainian errefuxiatu-izaera edo antzeko nazioarteko babes-baldintza 
-  aitortuta duten pertsonen kopurua autonomiaerkidegoen arabera bereiztea ez dela bizilekuaren 
+  aitortuta duten pertsonen kopurua autonomia erkidegoen arabera bereiztea ez dela bizilekuaren 
   arabera egiten, baizik eta izaera hori eragin zuen administrazio-izapidea egin zen lekuaren 
   arabera.
 
@@ -65,6 +65,9 @@ justificacion_global: |
 
   Iturria: Nazio Batuen Estatistika Sekzioa 
 
+comparabilidad: 
+
+  EAEn eskuragarri dagoen adierazleak ez ditu betetzen Nazio Batuen adierazlearen metadatuak, baina antzeko informazioa ematen du.
 
 dato_global: >- 
 
