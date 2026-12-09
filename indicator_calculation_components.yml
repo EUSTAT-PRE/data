@@ -1065,19 +1065,19 @@
       target_variant: sin_target
 '4':
   progress_status-o: moderate_progress
-  score-o: 2.1860246475
+  score-o: 2.1720336639
   4-1:
     progress_status-m: moderate_deterioration
-    score-m: -0.3633680008
+    score-m: -0.5032778375
     4-1-1:
       4-1-1 / Irakurmenean gutxienez 2. gaitasun-maila lortu duten 15 urteko pertsonen proportzioa:
         base_value: 82.6
         base_year: 2015.0
-        current_value: 74.2
-        current_year: 2022.0
+        current_value: 55.4
+        current_year: 2025.0
         direction: 1
         limit: null
-        progress_value: -1.1917217449
+        progress_value: -3.0691099914
         score-s: -5.0
         sign: 1
         status: significant_deterioration
@@ -1086,18 +1086,18 @@
       4-1-1 / Matematikan gutxienez 2. gaitasun-maila lortu duten 15 urteko pertsonen proportzioa:
         base_value: 80.5
         base_year: 2015.0
-        current_value: 77.3
-        current_year: 2022.0
+        current_value: 69.3
+        current_year: 2025.0
         direction: 1
         limit: null
-        progress_value: -0.3985298351
-        score-s: -4.1605409796
+        progress_value: -1.0256103743
+        score-s: -5.0
         sign: 1
         status: significant_deterioration
         target: 99.9
         target_year: 2030.0
       progress_status: significant_deterioration
-      score-i: -4.5802704898
+      score-i: -5.0
       target_variant: con_target
     4-1-2:
       4-1-2 / Bigarren hezkuntzako bigarren etaparen amaiera-tasa (20-22 urteko biztanleria):
