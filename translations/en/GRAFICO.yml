@@ -37,6 +37,7 @@ nodisponible: The Basque Country does not produce continuous official statistics
 3-8-2-titulo: "Proportion of the population with high health expenditures per household as a percentage of total household expenditure"
 3-9-1-titulo: "Premature deaths due to exposure to fine particulate matter (PM2.5) (EU indicator sdg_11_52)"
 3-a-1-titulo: "Proportion of people aged 15 and over who smoke daily"
+3-b-1-titulo: "Proportion of the target population covered by the vaccines included in the vaccination schedule"
 3-b-2-titulo: "Official Development Assistance for medical research and basic heath sectors"
 3-b-3-titulo: "Health product access index"
 
@@ -47,14 +48,17 @@ nodisponible: The Basque Country does not produce continuous official statistics
 4-3-1-titulo: "Participation rate of young people and adults in formal and non-formal education and training, by sex"
 4-5-1-titulo: "Parity indices (between women and men, upper and lower wealth quintiles, municipalities with more and less than 10,000 inhabitants, and people with and without limitations due to health problems) in the performance of educational activities (formal or non-formal) in the last 12 months or 4 weeks"
 4-6-1-titulo: "Proportion of people aged 16–65 who have achieved at least level 2 proficiency in reading comprehension and mathematics"
+4-7-1-titulo: "Extent to which global citizenship education (GCED) and education for sustainable development (ESD) are mainstreamed in  education policies, curricula, teacher education and student assessment"
+4-a-1-titulo: "Proportion of non-university educational institutions with access to basic services"
 4-b-1-titulo: "Official Development Assistance for scholarships (total gross disbursement)"
 
 5-1-1-titulo: "Existence of legal frameworks to promote, strengthen and monitor gender equality"
 5-2-1-titulo: "Rate of victimization against women at the hands of their current or former partner"
 5-2-2-titulo: "Rate of victimization against women due to sexual violence outside the family"
 5-3-1-titulo: "Proportion of 16 and 17 year old women who have married a man"
-5-4-1-titulo: "Time devoted to home and family care on an average day"
+5-4-1-titulo: "Time devoted to home and family care on an average day and gender parity index (between women and men) in average time on home and family care"
 5-5-1-titulo: "Proportion of positions held by women in regional, provincial and local legislative and governmental institutions"
+5-5-2-titulo: "Proportion of women in managerial, senior managerial and businesswomen positions"
 5-a-2-titulo: "Extent to which the legal framework guarantees women's equal rights to own or control land"
 5-b-1-titulo: "Proportion of people aged 16-74 who have used a mobile phone in the last three months"
 
@@ -83,6 +87,7 @@ nodisponible: The Basque Country does not produce continuous official statistics
 9-a-1-titulo: "Official Development Assistance for infrastructure (total gross disbursement)"
 
 
+10-1-1-titulo: "Growth rates of household expenditure or income per capita among the bottom 40 per cent of the population and the total population. Relative growth index of the income of the poorest 40 per cent"
 10-2-1-titulo: "Proportion of people living below 50% of the median income"
 10-3-1-titulo: "Prevalence (%) of people who feel discriminated against (due to their age, sex, place of birth, etc.) by sex"
 10-4-2-titulo: "Gini index of equivalent disposable income (post-fiscal)"
@@ -102,6 +107,7 @@ nodisponible: The Basque Country does not produce continuous official statistics
 
 
 12-1-1-titulo: "Policy instruments are developed, adopted or implemented to support the transition to sustainable consumption and production patterns"
+12-4-2-titulo: "a) Hazardous waste generated per capita and b) proportion of hazardous waste environmentally sound treated"
 12-5-1-titulo: "Proportion of municipal waste recycled in relation to total municipal waste generated and treated"
 12-6-1-titulo: "Number of organizations with EMAS or Ecolabel"
 12-7-1-titulo: "Level of implementation of sustainable public procurement policies"
@@ -110,6 +116,7 @@ nodisponible: The Basque Country does not produce continuous official statistics
 13-1-1-titulo: "Number of deaths directly attributed to disasters per 100,000 inhabitants"
 13-2-2-titulo: "Total greenhouse gas (GHG) emissions, per unit of real GDP, per capita, and rates of change compared to 1990 and 2005"
 
+14-2-1-titulo: "Use of ecosystem-based approaches to managing marine areas"
 14-3-1-titulo: "Average sea acidity (pH) measured at an agreed set of representative sampling stations"
 14-5-1-titulo: "Coverage of protected areas in relation to marine areas"
 
@@ -128,11 +135,10 @@ nodisponible: The Basque Country does not produce continuous official statistics
 16-1-4-titulo: "Proportion of the population that feels safe walking alone in their residential area after darke"
 16-1-E1-titulo: "Population that reports the occurrence of crimes, violence or vandalism in their area (EU indicator sdg_16_20)" 
 16-2-2-titulo: "Number of detected victims of human trafficking per 100,000 inhabitants, by type of exploitation"
-
 16-6-1-titulo: "Liquidated expenditure in proportion to the initial expenditure of the budgets of regional and local public administrations"
 16-6-2-titulo: "Proportion of the population that feels satisfied with the functioning of public services"
-
 16-7-1-titulo: "Proportions of women in a) the regional parliament, b) the public administration and c) the judiciary, compared to the distribution of women in the population"
+16-10-2-titulo: "Degree of adoption and implementation of constitutional, legal, or policy guarantees for public access to information"
 
 17-1-1-titulo: "Total revenue of regional and local public administrations as a proportion of GDP"
 17-1-2-titulo: "Proportion of regional and local government revenues from taxes"
@@ -323,7 +329,7 @@ OCECA-10-2-1-1A: Proportion of people living below 50% of the median income, con
 
 12-1-1-contenido: "<b>Desired direction:</b> Increase"
 12-2-2-contenido: "<b>Desired direction:</b> Decrease in the series Domestic material consumption per GDP"
-12-3-1-contenido: "<b>Desired direction:</b> No assessment"
+12-3-1-contenido: "<b>Desired direction:</b> Decrease"
 12-4-1-contenido:  |
   The indicator refers to the number of States (Parties) that have ratified, accepted, approved, or acceded to the following five Multilateral Environmental Agreements (MEAs). These agreements are regulated within the European Union, although the information required by the Secretariats of the respective Conventions is managed at the state level. The five agreements and their European legal bases are:
 
@@ -383,8 +389,9 @@ OCECA-10-2-1-1A: Proportion of people living below 50% of the median income, con
 16-1-E1-contenido: "<b>Desired direction:</b> Decrease"
 16-2-2-contenido: "<b>Desired direction:</b> Decrease"
 16-3-2-contenido: "<b>Desired direction:</b> Decrease"
+16-6-1-contenido: "<b>Desired direction:</b> The target is 100%, although it is considered adequate if the value is between 95-105%"
 16-6-2-contenido: "<b>Desired direction:</b> Increase"
-16-7-1-contenido: "<b>Desired direction:</b> The target is 1, although it is considered adequate if the value is between 0,8-1,2"
+16-7-1-contenido: "<b>Desired direction:</b> Increase"
 16-9-1-contenido: "<b>Desired direction:</b> Increase"
 16-10-1-contenido: |
   The Basque Country does not produce continuous official statistics using the indicator methodology, but wide ranging evidence allows us to estimate that the actual figure is very close to 0
@@ -400,6 +407,7 @@ OCECA-10-2-1-1A: Proportion of people living below 50% of the median income, con
 17-18-2-contenido: "<b>Desired direction:</b> Increase"
 17-18-3-contenido: "<b>Desired direction:</b> Increase"
 17-19-2-contenido: "<b>Desired direction:</b> Increase"
+
 
 
 # NOTAS

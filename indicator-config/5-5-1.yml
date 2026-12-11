@@ -7,19 +7,7 @@ data_notice_class: ''
 data_notice_heading: ''
 data_notice_text: ''
 data_show_map: false
-data_start_values:
-  - field: Series
-    value: GEN_PARL
-  - field: Series
-    value: GEN_G
-  - field: Series
-    value: GEN_REGIOPARL
-  - field: Series
-    value: GEN_REGIOG
-  - field: Series
-    value: GEN_LOCG
-  - field: Series
-    value: GEN_LOCP
+data_start_values: []
 embedded_feature_footer: ''
 embedded_feature_html: ''
 embedded_feature_tab_title: ''
@@ -35,10 +23,35 @@ graph_type: line
 indicator_name: global_indicators.5-5-1-title
 indicator_number: '5.5.1'
 national_geographical_coverage: ''
-page_content: GRAFICO.5-5-1-contenido
+page_content: ''
 permalink: ''
 precision: []
-progress_status: alcanzado
+auto_progress_calculation: true
+progress_calculation_options:
+  - series: GEN_PARL
+    direction: negative
+    target: 60
+    goldilocks_transform: "50+abs(Value-50)"
+  - series: GEN_G
+    direction: negative
+    target: 60
+    goldilocks_transform: "50+abs(Value-50)"
+  - series: GEN_REGIOPARL
+    direction: negative
+    target: 60
+    goldilocks_transform: "50+abs(Value-50)"
+  - series: GEN_REGIOG
+    direction: negative
+    target: 60
+    goldilocks_transform: "50+abs(Value-50)"
+  - series: GEN_LOCP
+    direction: negative
+    target: 60
+    goldilocks_transform: "50+abs(Value-50)"
+  - series: GEN_LOCG
+    direction: negative
+    target: 60
+    goldilocks_transform: "50+abs(Value-50)"
 reporting_status: complete
 sort: ''
 sources:

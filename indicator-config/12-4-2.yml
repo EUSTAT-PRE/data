@@ -23,10 +23,15 @@ graph_type: line
 indicator_name: global_indicators.12-4-2-title
 indicator_number: '12.4.2'
 national_geographical_coverage: ''
-page_content: GRAFICO.12-4-2-contenido
+page_content: ''
 permalink: ''
 precision: []
-progress_status: retroceso
+auto_progress_calculation: true
+progress_calculation_options:
+  - series: EN_HAZ_PCAP
+    direction: negative
+  - series: EU_HAZ_TREAT
+    direction: positive
 reporting_status: complete
 sort: ''
 sources:

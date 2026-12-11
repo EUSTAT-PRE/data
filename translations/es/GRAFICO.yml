@@ -37,6 +37,7 @@ nodisponible: La CA de Euskadi no elabora estadísticas oficiales continuas con 
 3-9-1-titulo: "Muertes prematuras por exposición a partículas finas (PM2,5) (Indicador UE sdg_11_52)"
 3-8-2-titulo: "Proporción de la población con grandes gastos sanitarios por hogar como porcentaje del total de gasto del hogar"
 3-a-1-titulo: "Proporción de personas de 15 y más años que fuman a diario"
+3-b-1-titulo: "Proporción de la población inmunizada con las vacunas incluidas en el calendario vacunal"
 3-b-2-titulo: "Ayuda Oficial al Desarrollo destinada a la investigación médica y la atención sanitaria básica" 
 3-b-3-titulo: "Índice de acceso a los productos sanitarios"
 
@@ -47,14 +48,17 @@ nodisponible: La CA de Euskadi no elabora estadísticas oficiales continuas con 
 4-3-1-titulo: "Tasa de participación de personas jóvenes y adultas en la educación y formación académica y no académica, desglosada por sexo"
 4-5-1-titulo: "Índices de paridad (entre mujeres y hombres, quintiles de riqueza superior e inferior, municipios de más y menos de 10.000 habitantes y personas con y sin limitaciones por problemas de salud) en la realización de actividades educativas (formales o no formales) en los últimos 12 meses o 4 semanas"
 4-6-1-titulo: "Proporción de personas entre 16 y 65 años que han alcanzado al menos el nivel 2 de competencia en la escala de comprensión lectora y en matemáticas"
+4-7-1-titulo: "Grado en que la educación para la ciudadanía mundial (ECM) y la educación para el desarrollo sostenible (EDS) se integran en las políticas educativas, los planes de estudio, la formación del profesorado y la evaluación del alumnado" 
+4-a-1-titulo: "Proporción de centros educativos no universitarios con acceso a servicios básicos"
 4-b-1-titulo: "Ayuda Oficial al Desarrollo destinada a becas (desembolso bruto total)"
 
 5-1-1-titulo: "Existencia de marcos jurídicos para promover, reforzar y supervisar la igualdad de género"
 5-2-1-titulo: "Tasa de victimizaciones contra las mujeres a manos de su actual o anterior pareja "
 5-2-2-titulo: "Tasa de victimizaciones contra las mujeres por violencia sexual fuera del ámbito familiar"
 5-3-1-titulo: "Proporción de mujeres de 16 y 17 años que han contraído matrimonio con un hombre"
-5-4-1-titulo: "Tiempo dedicado al hogar y familia en un día promedio"
+5-4-1-titulo: "Tiempo dedicado al hogar y familia en un día promedio e índice de paridad de género (entre mujeres y hombres) en el tiempo medio dedicado al hogar y la familia"
 5-5-1-titulo: "Proporción de cargos ocupados por mujeres en instituciones legislativas y gubernamentales autonómicas, forales y locales"
+5-5-2-titulo: "Proporción de mujeres en cargos directivos, alta dirección y empresarias"
 5-a-2-titulo: "Grado en que el marco jurídico garantiza la igualdad de derechos de la mujer a la propiedad o el control de tierras"
 5-b-1-titulo: "Proporción de personas entre 16 y 74 años que han usado el móvil en los últimos tres meses"
 
@@ -83,12 +87,12 @@ nodisponible: La CA de Euskadi no elabora estadísticas oficiales continuas con 
 9-4-E1-titulo: "Intensidad de las emisiones atmosféricas de la industria manufacturera (Indicador UE sdg_09_70)" 
 9-a-1-titulo: "Ayuda Oficial al Desarrollo destinada a infraestructuras, (desembolso bruto total)"
 
+10-1-1-titulo: "Tasas de crecimiento per cápita de los gastos o ingresos de los hogares del 40 % más pobre de la población y la población total. Índice de crecimiento relativo de los ingresos del 40 % más pobre"
 10-2-1-titulo: "Proporción de personas que viven por debajo del 50% de la mediana de los ingresos"
 10-3-1-titulo: "Prevalencia (%) de personas que se sienten discriminadas (por su edad, sexo, lugar de nacimiento, ...) por sexo"
 10-4-2-titulo: "Índice de Gini del ingreso disponible equivalente (postfiscal)"
 10-7-4-titulo: "Número de personas refugiadas o bajo protección internacional por cada 100.000 habitantes"
 10-b-1-titulo: "Ayuda Oficial al Desarrollo total (desembolso bruto)"
-
 
 11-1-1-titulo: "Proporción de personas que viven en hogares con determinadas deficiencias en la vivienda"
 11-4-1-titulo: "Gasto per cápita de las administraciones públicas autonómicas y locales en la preservación, protección y conservación del patrimonio cultural"
@@ -102,6 +106,7 @@ nodisponible: La CA de Euskadi no elabora estadísticas oficiales continuas con 
 11-c-1-titulo: "Total de asistencia oficial para el desarrollo y otros flujos oficiales destinados a infraestructuras urbanas o proyectos de infraestructuras urbanas, por sector"
 
 12-1-1-titulo: "Se elaboran, adoptan o aplican instrumentos de política destinados a apoyar la transición hacia modalidades de consumo y producción sostenibles"
+12-4-2-titulo: "a) Residuos peligrosos generados per cápita y b) proporción de residuos peligrosos tratados de manera ecológicamente racional"
 12-5-1-titulo: "Proporción de residuos municipales reciclados en relación al total de residuos municipales generados y tratados"
 12-6-1-titulo: "Número de organizaciones con EMAS o Ecolabel"
 12-7-1-titulo: "Nivel de implementación de las políticas de contratación pública sostenible"
@@ -110,6 +115,7 @@ nodisponible: La CA de Euskadi no elabora estadísticas oficiales continuas con 
 13-1-1-titulo: "Número de personas muertas directamente atribuido a desastres por cada 100.000 habitantes"
 13-2-2-titulo: "Emisiones totales de gases de efecto invernadero (GEI), por unidad de PIB real, per cápita, y tasas de variación respecto a 1990 y 2005"
 
+14-2-1-titulo: "Aplicación de enfoques basados en ecosistemas para gestionar las zonas marinas"
 14-3-1-titulo: "Acidez media del mar (pH) medida en un conjunto convenido de estaciones de muestreo representativas"
 14-5-1-titulo: "Cobertura de las zonas protegidas en relación con las zonas marinas"
 
@@ -127,11 +133,10 @@ nodisponible: La CA de Euskadi no elabora estadísticas oficiales continuas con 
 16-1-4-titulo: "Proporción de la población que se siente segura al caminar sola en su zona de residencia después de que oscurece"
 16-1-E1-titulo: "Población que reporta ocurrencia de delitos, violencia o vandalismo en su área (Indicador UE sdg_16_20)" 
 16-2-2-titulo: "Número de víctimas detectadas de tráfico de personas por cada 100.000 habitantes, desglosado por tipo de explotación"
-
 16-6-1-titulo: "Gasto liquidado en proporción al gasto inicial de los presupuestos de las administraciones públicas autonómicas y locales"
 16-6-2-titulo: "Proporción de la población que se siente satisfecha con el funcionamiento de los servicios públicos"
-
 16-7-1-titulo: "Proporciones de mujeres en a) el parlamento autonómico, b) la administración pública y c) el poder judicial, en comparación con la distribución de las mujeres en la población"
+16-10-2-titulo: "Grado de adopción y aplicación de garantías constitucionales, legales o normativas para el acceso público a la información"
 
 17-1-1-titulo: "Total de ingresos de las Administraciones Públicas Autonómicas y Locales en proporción al PIB "
 17-1-2-titulo: "Proporción de los ingresos de las administraciones públicas autonómicas y locales provenientes de impuestos"
@@ -329,7 +334,7 @@ OCECA-10-2-1-1A: Proporción de personas que viven por debajo del 50% de la medi
   de la situación socioeconómica y de sus posibilidades de evolución.
 12-1-1-contenido: "<b>Dirección deseada:</b> Ascenso"
 12-2-2-contenido: "<b>Dirección deseada:</b> Descenso en la serie Consumo material interno por PIB"
-12-3-1-contenido: "<b>Dirección deseada:</b> No evaluable"
+12-3-1-contenido: "<b>Dirección deseada:</b> Descenso"
 12-4-1-contenido:  |
   El indicador se refiere al número de Estados (Partes) que han ratificado, aceptado, aprobado o se han adherido a los 
   siguientes cinco Acuerdos Ambientales Multilaterales (AAM). Estos acuerdos están regulados en el ámbito de la 
@@ -386,8 +391,9 @@ OCECA-10-2-1-1A: Proporción de personas que viven por debajo del 50% de la medi
 16-1-E1-contenido:  "<b>Dirección deseada:</b> Descenso"
 16-2-2-contenido: "<b>Dirección deseada:</b> Descenso"
 16-3-2-contenido: "<b>Dirección deseada:</b> Descenso"
+16-6-1-contenido: "<b>Dirección deseada:</b> El objetivo es 100%, aunque se considera adecuado si el valor está entre 95-105 %"
 16-6-2-contenido: "<b>Dirección deseada:</b> Ascenso"
-16-7-1-contenido: "<b>Dirección deseada:</b> El objetivo es 1, aunque se considera adecuado si el valor está entre 0,8 y 1,2"
+16-7-1-contenido: "<b>Dirección deseada:</b> Ascenso"
 16-9-1-contenido: "<b>Dirección deseada:</b> Ascenso"
 16-10-1-contenido: |
   La CA de Euskadi no elabora estadísticas oficiales continuas con la metodología del indicador, pero diversos indicios permiten estimar que el dato real se encuentra muy próximo a 0
@@ -403,6 +409,7 @@ OCECA-10-2-1-1A: Proporción de personas que viven por debajo del 50% de la medi
 17-18-2-contenido: "<b>Dirección deseada:</b> Ascenso"
 17-18-3-contenido: "<b>Dirección deseada:</b> Ascenso"
 17-19-2-contenido: "<b>Dirección deseada:</b> Ascenso"
+
 
 
 # NOTAS

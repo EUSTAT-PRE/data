@@ -23,10 +23,10 @@ graph_type: line
 indicator_name: global_indicators.10-7-4-title
 indicator_number: '10.7.4'
 national_geographical_coverage: ''
-page_content: GRAFICO.10-7-4-contenido
+page_content: ''
 permalink: ''
 precision: []
-progress_status: retroceso
+progress_status: noevaluado
 reporting_status: complete
 sort: ''
 sources: 

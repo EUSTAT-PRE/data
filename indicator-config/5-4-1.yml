@@ -27,10 +27,25 @@ graph_type: line
 indicator_name: global_indicators.5-4-1-title
 indicator_number: '5.4.1'
 national_geographical_coverage: ''
-page_content: GRAFICO.5-4-1-contenido
+page_content: ''
 permalink: ''
 precision: []
-progress_status: progreso
+auto_progress_calculation: true
+progress_calculation_options:
+  - series: SL_DOM_TSPD
+    direction: negative
+    target: 1.03
+    goldilocks_transform: "max(fem/masc, masc/fem)"
+    goldilocks_groups:
+      fem:
+        column: Sexo
+        value: F
+      masc:
+        column: Sexo
+        value: M        
+  - series: EU_SL_DOM_TSPD_RATIO
+    direction: negative
+    target: 1.03
 reporting_status: complete
 sort: ''
 sources:

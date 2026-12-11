@@ -23,10 +23,17 @@ graph_type: line
 indicator_name: global_indicators.9-4-1-title
 indicator_number: '9.4.1'
 national_geographical_coverage: ''
-page_content: GRAFICO.9-4-1-contenido
+page_content: ''
 permalink: ''
 precision: []
-progress_status: alcanzado
+auto_progress_calculation: true
+progress_calculation_options:
+  - series: EN_ATM_CO2
+    direction: negative
+  - series: EN_ATM_CO2MVA
+    direction: negative
+  - series: EN_ATM_CO2GDP
+    direction: negative
 reporting_status: complete
 sort: ''
 sources:

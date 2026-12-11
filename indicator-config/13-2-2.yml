@@ -15,18 +15,32 @@ embedded_feature_title: ''
 embedded_feature_url: ''
 expected_disaggregations: []
 graph_annotations: []
-graph_limits: []
+graph_limits:
+  - series: EU_GHG_TV1990
+    minimum: -50
+    maximum: 5
 graph_stacked_disaggregation: ''
+graph_target_lines:
+  - series: EU_GHG_TV1990
+    unit: ''
+    label_content: indicator.meta_europea
+    value: -45.0
 graph_title: global_indicators.13-2-2-title
 graph_titles: []
 graph_type: line
 indicator_name: global_indicators.13-2-2-title
 indicator_number: '13.2.2'
 national_geographical_coverage: ''
-page_content: GRAFICO.13-2-2-contenido
+page_content: ''
 permalink: ''
 precision: []
-progress_status: alcanzado
+auto_progress_calculation: true
+progress_calculation_options:
+  - series: EN_ATM_GHGT_AIP
+    direction: negative
+  - series: EU_GHG_TV1990
+    direction: negative
+    target: -45.0
 reporting_status: complete
 sort: ''
 sources:

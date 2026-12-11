@@ -1,7 +1,7 @@
  # Metadatos nacionales (ficha metodológica)
  
 indicador_disponible: >-
-  global_indicators.5-5-2-title
+  GRAFICO.5-5-2-titulo
 
 objetivo_global: objetivo_largo.5-titulo
 meta_global: meta_largo.5-5-titulo
@@ -24,11 +24,11 @@ formula: |
   $DIR_{gizonak}^{t} =$ gizonak dagokion jardueran $t$ urtean
 
 desagregacion: |
-  Okupazioa
-
   Lurralde historikoa
 
 periodicidad: FUENTE.FREQ_A
+
+texto_oceca: FUENTE.oceca
 
 observaciones: |
   Zuzendaritza-kargutzat hartzen dira LSN-2011ko 1. taldeko okupazio guztiak; goi-zuzendaritzatzat, 
@@ -47,6 +47,8 @@ observaciones: |
    15 Beste epigrafe batzuetan sailkatu gabeko beste zerbitzu-enpresa batzuetako zuzendariak eta kudeatzaileak
 
   Emakume enpresaritzat hartzen dira norberaren konturako jarduera ekonomikoa egiten dutenak.  
+
+  Helburua da adierazlearen balioa % 50 izatea, baina egokitzat jotzen da % 40 eta % 60 bitartekoa bada.
 
 
  # Metadatos mundiales (Descripción del indicador)  

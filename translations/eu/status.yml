@@ -1,7 +1,7 @@
 exploring_data_sources: Datu-iturriak arakatzen
 overall_reporting_status: Egoera orokorra
 reported_online: Online informatua
-reporting_status: Jarraipen txostena
+reporting_status: Aurrerapen estatistikak
 statistics_in_progress: Lanean
 no_data_available: Ez dago daturik eskuragarri
 not_applicable: Ez aplikagarria
@@ -17,22 +17,44 @@ disaggregation_status_by_field: 'Desagregazioa %field bidez'
 not_specified: Ez da zehazten
 reported: Informatua
 description: |
-  Jarraipen txostenak Euskal Autonomia Erkidegoan Garapen Jasangarrirako Helburuak (GJH) lortzeko egindako aurrerapenaren deskribapen orokorra ematen du.
-
-  Aurrerapena ebaluatzeko prozedurari buruz gehiago jakiteko, ikus <a href="https://sdg.eustat.eus/metodologia">Garapen Jasangarrirako Helburuen aurrerapenaren neurketa</a>.
-
-progress_status: <b>Jarraipena</b>
+  2030 Agendako adierazleen eta xedeen aurrerapena modu jarraian ebaluatzen da; jarraipen horren emaitza 17 Helburuetako bakoitzari dagokion orrian ikus daiteke. Atal honetan, ebaluazio jarrai horren emaitzak laburbilduz, Euskal Autonomia Erkidegoan Garapen Jasangarrirako Helburuak betetzeko egindako aurrerapena deskribatzen da.
+  
+  Aurrerapena ebaluatzeko prozedurari buruz gehiago jakiteko, ikus <a href="BASEURL/metodologia/">Garapen Jasangarrirako Helburuen aurrerapenaren neurketa</a>.
+progress_status: <b>Aurrerapena</b>
 progress_not_available: Ez dago daturik
 progress_challenges_remain: Erronkek jarraitzen dute
 progress_approaching_target: Xedera hurbilduz
 progress_target_achieved: Xedea lortuta
-progress_help: Nola goaz 2030eko helburuari dagokionez?
-alcanzado: Xedea lortuta edo lortzeko bidean
-en_progreso: Arrazoizko aurrerapena, baina bizkortu egin behar da
-retroceso: Geldialdia edo atzerakada
+progress_help: Garapen Jasangarrirako Helburuen aurrerapenaren neurketa
 no_evaluado: Ez ebaluagarria
+meta_alcanzada: Xedea lortuta
 territorio: Lurraldea
 sexo: Sexua
 municipio: Udalerria
 europeo: Europarra
-
+# Aurrerapen-kategoriak target aldaerarekin
+significant_progress_sin_target: Aurrerapen nabarmena
+significant_progress_mixto: Aurrerapen nabarmena / Xedea lortuta edo lortzeko bidean
+significant_progress_con_target: Xedea lortuta edo lortzeko bidean
+moderate_progress_sin_target: Neurrizko aurrerapena
+moderate_progress_mixto: Neurrizko aurrerapena
+moderate_progress_con_target: Neurrizko aurrerapena xederantz
+no_progress_sin_target: Geldialdia
+no_progress_mixto: Geldialdia
+moderate_deterioration_sin_target: Neurrizko atzerakada
+moderate_deterioration_mixto: Neurrizko atzerakada / Aurrerapen eskasegia xedea lortzeko
+moderate_deterioration_con_target: Aurrerapen eskasegia xedea lortzeko
+significant_deterioration_sin_target: Atzerakada nabarmena
+significant_deterioration_mixto: Atzerakada nabarmena / Atzerakada xedearekiko
+significant_deterioration_con_target: Atzerakada xedearekiko
+download_progress_csv: Aurrerapen estatistiken datuak deskargatu (.csv)
+print_page: Aurrerapen estatistikak inprimatu
+# Helburuaren araberako aurrerapen txostenaren etiketak (progrestatus-objetivos)
+view_goal: Helburua ikusi
+goals_report: Helburuen aurrerapena
+goals_report_desc: Garapen Jasangarrirako 17 helburuetako bakoitzaren aurrerapen maila aurkezten da. Helburu bakoitzaren irudian klik eginda, helburuko xede eta adierazleen aurrerapen datuak ikus daitezke.
+indicators_report: Adierazleen aurrerapena
+indicators_report_desc: 2030 Agendan barneratutako adierazle guztien artean aurrerapen egoera desberdinetan dauden adierazleen kopuruak eskaintzen dira. Xehetasunetan Helburukako datuak ikus daitezke.
+targets_report: Xedeen aurrerapena
+targets_report_desc: 2030 Agendako 169 xedeen artean aurrerapen egoera desberdinetan dauden xedeen kopuruak azaltzen dira. Xehetasunetan Helburukako datuak ikus daitezke.
+detail_by_goal: Helburuen araberako xehetasunak

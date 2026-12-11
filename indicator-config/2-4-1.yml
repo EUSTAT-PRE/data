@@ -32,7 +32,7 @@ indicator_tabs:
   tab_3: ''
   tab_4: ''
 national_geographical_coverage: ''
-page_content: GRAFICO.2-4-1-contenido
+page_content: ''
 permalink: ''
 placeholder: ''
 precision: []
@@ -40,7 +40,13 @@ proxy: ''
 proxy_series: []
 publications: []
 related_indicators: []
-progress_status: progreso
+auto_progress_calculation: true
+progress_calculation_options:
+  - series: AG_LND_FOVH
+    direction: positive
+  - series: AG_LND_NFI
+    direction: positive
+    limit: 100
 reporting_status: complete
 sort: ''
 sources:

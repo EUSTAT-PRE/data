@@ -23,10 +23,17 @@ graph_type: line
 indicator_name: global_indicators.5-a-1-title
 indicator_number: '5.a.1'
 national_geographical_coverage: ''
-page_content: GRAFICO.5-a-1-contenido
+page_content: ''
 permalink: ''
 precision: []
-progress_status: progreso
+auto_progress_calculation: true
+progress_calculation_options:
+  - series: SP_LGL_LNDAGSEC
+    direction: positive
+  - series: SP_GNP_WNOWNS
+    direction: negative
+    target: 60
+    goldilocks_transform: "50+abs(Value-50)"
 reporting_status: complete
 sort: ''
 sources:

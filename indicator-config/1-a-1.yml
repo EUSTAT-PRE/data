@@ -17,16 +17,19 @@ expected_disaggregations: []
 graph_annotations: []
 graph_limits: []
 graph_stacked_disaggregation: ''
-graph_title: global_indicators.1-a-1-title
+graph_title: GRAFICO.1-a-1-titulo
 graph_titles: []
 graph_type: line
 indicator_name: global_indicators.1-a-1-title
 indicator_number: '1.a.1'
 national_geographical_coverage: ''
-page_content: GRAFICO.1-a-1-contenido
+page_content: ''
 permalink: ''
 precision: []
-progress_status: retroceso
+auto_progress_calculation: true
+progress_calculation_options:
+  - series: EU_ODA_POVG
+    direction: positive
 reporting_status: complete
 sort: ''
 sources:

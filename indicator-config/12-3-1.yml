@@ -23,14 +23,19 @@ graph_type: bar
 indicator_name: global_indicators.12-3-1-title
 indicator_number: '12.3.1'
 national_geographical_coverage: ''
-page_content: GRAFICO.12-3-1-contenido
+page_content: ''
 permalink: ''
 precision: []
-progress_status: noevaluado
+auto_progress_calculation: true
+progress_calculation_options:
+  - series: AG_FOOD_WST
+    direction: negative
+  - series: AG_FOOD_WST_PC
+    direction: negative
 reporting_status: complete
 sources:
   - organisation: FUENTE.ELIKA
-    periodicity: FUENTE.FREQ_A4
+    periodicity: FUENTE.FREQ_A2
     url: FUENTE.ELIKA_xahu_url
     url_text: FUENTE.ELIKA_xahu
     logo: FUENTE.ELIKA_logo

@@ -23,10 +23,15 @@ graph_type: line
 indicator_name: global_indicators.9-2-1-title
 indicator_number: '9.2.1'
 national_geographical_coverage: ''
-page_content: GRAFICO.9-2-1-contenido
+page_content: ''
 permalink: ''
 precision: []
-progress_status: retroceso
+auto_progress_calculation: true
+progress_calculation_options:
+  - series: NV_IND_MANF
+    direction: positive
+  - series: NV_IND_MANFPC
+    direction: positive
 reporting_status: complete
 sort: ''
 sources:

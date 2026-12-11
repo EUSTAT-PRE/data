@@ -17,16 +17,21 @@ expected_disaggregations: []
 graph_annotations: []
 graph_limits: []
 graph_stacked_disaggregation: ''
-graph_title: global_indicators.3-8-2-title
+graph_title: GRAFICO.3-8-2-titulo
 graph_titles: []
 graph_type: line
 indicator_name: global_indicators.3-8-2-title
 indicator_number: '3.8.2'
 national_geographical_coverage: ''
-page_content: GRAFICO.3-8-2-contenido
+page_content: ''
 permalink: ''
 precision: []
-progress_status: retroceso
+auto_progress_calculation: true
+progress_calculation_options:
+  - series: SH_XPD_EARN25
+    direction: negative
+  - series: SH_XPD_EARN10
+    direction: negative
 reporting_status: complete
 sort: ''
 sources:

@@ -37,6 +37,7 @@ nodisponible: Euskal AEk ez du estatistika jarraitu eta ofizialik egiten adieraz
 3-8-2-titulo: "Etxeko osasun-gastu handiak dituzten biztanleen proportzioa, etxeko gastu osoaren ehuneko gisa"
 3-9-1-titulo: "Partikula finekiko (PM2,5) esposizioagatiko heriotza goiztiarrak (EBren sdg_11_52 adierazlea)"
 3-a-1-titulo: "Egunero erretzen duten 15 urte eta gehiagoko pertsonen proportzioa"
+3-b-1-titulo: "Txertaketa egutegiko txertoekin inmunizatutako biztanleriaren proportzioa"
 3-b-2-titulo: "Osasun-ikerketara eta oinarrizko osasun-arretara bideratutako Garapenerako Laguntza Ofiziala"
 3-b-3-titulo: "Osasun-produktuetarako irismen-indizea"
 
@@ -47,14 +48,17 @@ nodisponible: Euskal AEk ez du estatistika jarraitu eta ofizialik egiten adieraz
 4-3-1-titulo: "Gazteek eta helduek hezkuntza eta prestakuntza akademikoan eta ez-akademikoan duten parte-hartzearen tasa, sexuaren arabera banatuta"
 4-5-1-titulo: "Parekotasun-indizeak (emakume eta gizonen artean, goi- eta behe-aberastasuneko kintilak, 10.000 biztanle baino gehiagoko eta gutxiagoko udalerriak eta osasun-arazoak dituzten eta ez dituzten pertsonen artean), azken 12 edo 4 asteetan hezkuntza-jarduerak (formalak edo ez-formalak) egitean"
 4-6-1-titulo: "Irakurmen-eskalan eta matematikan gutxienez 2. gaitasun maila lortu duten 16 eta 65 urte bitarteko pertsonen proportzioa"
+4-7-1-titulo: "Munduko hiritartasunerako hezkuntza (MHH) eta garapen jasangarrirako hezkuntza (GJH) zenbateraino barneratzen diren hezkuntza-politiketan, ikasketa-planetan, irakasleen prestakuntzan eta ikasleen ebaluazioan"
+4-a-1-titulo: "Oinarrizko zerbitzuak dituzten unibertsitatez kanpoko ikastetxeen proportzioa"
 4-b-1-titulo: "Beketara bideratutako Garapenerako Laguntza Ofiziala (guztizko ordainketa gordina)"
 
 5-1-1-titulo: "Genero-berdintasuna sustatzeko, indartzeko eta gainbegiratzeko esparru juridikoak izatea"
 5-2-1-titulo: "Egungo edo aurreko bikotekideak emakumeen aurka egindako biktimizazioen tasa"
 5-2-2-titulo: "Familiatik kanpoko sexu-indarkeriagatiko emakume-biktimizazioen tasa"
 5-3-1-titulo: "Gizon batekin ezkondu diren 16 eta 17 urteko emakumeen proportzioa"
-5-4-1-titulo: "Batez besteko egun batean etxeari eta familiari eskainitako denbora"
+5-4-1-titulo: "Batez besteko egun batean etxeari eta familiari eskainitako denbora eta genero-parekotasunaren indizea (emakume eta gizonen artean) etxeari eta familiari eskainitako batez besteko denboran"
 5-5-1-titulo: "Autonomia-, foru- eta toki-erakundeetako legegintza- eta gobernu-erakundeetan emakumeek betetako karguen proportzioa"
+5-5-2-titulo: "Emakumeen proportzioa zuzendaritza, goi-zuzendaritza kargudunen eta enpresarien artean"
 5-a-2-titulo: "Lege-esparruak zenbateraino bermatzen duen emakumeek lurren jabetza edo kontrolerako duten eskubide-berdintasuna"
 5-b-1-titulo: "Azken hiru hilabeteetan mugikorra erabili duten 16 eta 74 urte bitarteko pertsonen proportzioa"
 
@@ -83,6 +87,7 @@ nodisponible: Euskal AEk ez du estatistika jarraitu eta ofizialik egiten adieraz
 9-a-1-titulo: "Azpiegituretara bideratutako Garapenerako Laguntza Ofiziala (guztizko ordainketa gordina)"
 
 
+10-1-1-titulo: "Etxeko gastuen edo diru-sarreren hazkunde-tasa per capita, biztanleria osoarena eta % 40 pobreenarena. % 40 txiroenen diru-sarreren hazkunde erlatiboaren indizea"
 10-2-1-titulo: "Diru-sarreren medianaren %50etik behera bizi diren pertsonen proportzioa"
 10-3-1-titulo: "Diskriminatuta sentitzen diren pertsonen prebalentzia ( %) (adinagatik, sexuagatik, jaioterriagatik...), sexuaren arabera"
 10-4-2-titulo: "Eskura dagoen diru-sarrera baliokidearen Gini indizea (postfiskala)"
@@ -103,6 +108,7 @@ nodisponible: Euskal AEk ez du estatistika jarraitu eta ofizialik egiten adieraz
 
 
 12-1-1-titulo: "Kontsumo- eta ekoizpen-modalitate jasangarrietarako trantsizioa bultzatzeko politika-tresnak egiten, hartzen edo aplikatzen dira"
+12-4-2-titulo: "a) Hondakin arriskutsuak biztanleko eta b) ekologikoki arrazoizkoa den moduren batean tratatutako hondakin arriskutsuen proportzioa"
 12-5-1-titulo: "Birziklatutako hiri-hondakinen proportzioa, sortutako eta tratatutako hiri-hondakinen guztizkoarekiko"
 12-6-1-titulo: "EMAS edo Ecolabel duten erakundeen kopurua"
 12-7-1-titulo: "Kontratazio publiko jasangarrirako politiken ezarpen maila"
@@ -111,6 +117,7 @@ nodisponible: Euskal AEk ez du estatistika jarraitu eta ofizialik egiten adieraz
 13-1-1-titulo: "Hondamendien ondorioz zuzenean hildako pertsonen kopurua 100.000 biztanleko"
 13-2-2-titulo: "Berotegi-efektuko gasen (BEG) emisio totalak, per capita BPG unitateko, eta aldaketa-tasak 1990 eta 2005eko datuekiko" 
 
+14-2-1-titulo: "Ekosistemetan oinarritutako ikuspegiak aplikatzea itsas eremuak kudeatzeko"
 14-3-1-titulo: "Itsasoaren batez besteko azidotasuna (pH), laginketa-estazio adierazgarrien multzo hitzartu batean neurtuta"
 14-5-1-titulo: "Eremu babestuen estaldura, itsas eremuei dagokienez"
 
@@ -129,11 +136,10 @@ nodisponible: Euskal AEk ez du estatistika jarraitu eta ofizialik egiten adieraz
 16-1-4-titulo: "Ilundu ondoren bizi diren zonaldean bakarrik ibiltzean seguru sentitzen den biztanleriaren proportzioa"
 16-1-E1-titulo: "Bizi den eremuan delituak, indarkeria edo bandalismoa gertatzen direla adierazten duen biztanleria (EBren sdg_16_20 adierazlea)" 
 16-2-2-titulo: "Pertsona-trafikoan detektatutako biktimen kopurua 100.000 biztanleko, esplotazio-motaren arabera"
-
 16-6-1-titulo: "Autonomia-erkidegoetako eta tokiko administrazio publikoek likidatutako gastua, aurrekontuetako hasierako gastuarekiko proportzioan"
 16-6-2-titulo: "Zerbitzu publikoen funtzionamenduarekin gustura dauden biztanleen proportzioa"
-
 16-7-1-titulo: "Emakumeen proportzioak a) parlamentu autonomikoan, b) administrazio publikoan eta c) botere judizialean, emakumeek biztanlerian duten banaketarekin alderatuta"
+16-10-2-titulo: "Informazioaren eskuragarritasun publikorako konstituzio-, lege- edo arau-bermeen ezarpen-maila eta aplikazioa"
 
 17-1-1-titulo: "Autonomia-erkidegoetako eta tokiko administrazio publikoen diru-sarrerak, guztira, BPGarekiko proportzioan"
 17-1-2-titulo: "Autonomia-erkidegoetako eta tokiko administrazio publikoen zergetatik datozen diru-sarreren proportzioa"
@@ -328,7 +334,7 @@ OCECA-10-2-1-1A: "Diru-sarreren medianaren % 50etik behera bizi diren pertsonen 
 
 12-1-1-contenido: "<b>Nahi den norabidea:</b> Igoera"
 12-2-2-contenido: "<b>Nahi den norabidea:</b> Jaitsiera BPGren araberako Barne-materialaren kontsumoa seriean"
-12-3-1-contenido: "<b>Nahi den norabidea:</b> Ez ebaluagarria"
+12-3-1-contenido: "<b>Nahi den norabidea:</b> Jaitsiera"
 12-4-1-contenido:  |
   Adierazleak Ingurumen Akordio Multilateral (AAM) hauek berretsi, onartu edo atxiki diren Estatu (Alderdi) kopuruari egiten dio erreferentzia. 
   Akordio horiek Europar Batasunaren esparruan daude araututa, baina kasuan kasuko konbentzioetako idazkaritzek eskatutako informazioa estatu-mailan 
@@ -386,8 +392,9 @@ OCECA-10-2-1-1A: "Diru-sarreren medianaren % 50etik behera bizi diren pertsonen 
 16-1-E1-contenido:  "<b>Nahi den norabidea:</b> Jaitsiera"
 16-2-2-contenido: "<b>Nahi den norabidea:</b> Jaitsiera"
 16-3-2-contenido: "<b>Nahi den norabidea:</b> Jaitsiera"
+16-6-1-contenido: "<b>Nahi den norabidea:</b> Helburua % 100 da, baina egokitzat jotzen da balioa % 95-105 bitartekoa bada"
 16-6-2-contenido: "<b>Nahi den norabidea:</b> Igoera"
-16-7-1-contenido: "<b>Nahi den norabidea:</b> Helburua 1 da, baina egokitzat jotzen da balioa  0,8-1,2 bitartekoa bada"
+16-7-1-contenido: "<b>Nahi den norabidea:</b> Igoera"
 16-9-1-contenido: "<b>Nahi den norabidea:</b> Igoera"
 16-10-1-contenido: |
   Euskal AEk ez du estatistika jarraitu eta ofizialik egiten adierazlearen metodologiarekin, baina hainbat zantzuk adierazten dutenaren arabera, benetako datua 0tik oso hurbil dago
@@ -403,6 +410,7 @@ OCECA-10-2-1-1A: "Diru-sarreren medianaren % 50etik behera bizi diren pertsonen 
 17-18-2-contenido: "<b>Nahi den norabidea:</b> Igoera"
 17-18-3-contenido: "<b>Nahi den norabidea:</b> Igoera"
 17-19-2-contenido: "<b>Nahi den norabidea:</b> Igoera"
+
 
 
 # NOTAS

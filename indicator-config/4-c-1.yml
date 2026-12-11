@@ -31,12 +31,18 @@ graph_type: line
 indicator_name: global_indicators.4-c-1-title
 indicator_number: '4.c.1'
 national_geographical_coverage: ''
-page_content: GRAFICO.4-c-1-contenido
+page_content: ''
 permalink: ''
 precision: []
-progress_status: alcanzado
+auto_progress_calculation: true
+progress_calculation_options:
+  - direction: positive
+    limit: 100
 reporting_status: complete
 sort: ''
-sources: []
+sources:
+  - organisation: FUENTE.Euskadi_Educación
+    periodicity: FUENTE.FREQ_A
+    logo: FUENTE.Euskadi_logo
 standalone: false
 tags: []

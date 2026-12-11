@@ -1,25 +1,35 @@
-# Metadatos nacionales (ficha metodológica)
+ # Metadatos nacionales (ficha metodológica)
  
-indicador_disponible: GRAFICO.nodisponible
+indicador_disponible: >-
+  GRAFICO.14-2-1-titulo
 
-# objetivo_global: objetivo_largo.14-titulo
-# meta_global: meta_largo.14-2-titulo
+objetivo_global: objetivo_largo.14-titulo
+meta_global: meta_largo.14-2-titulo
 #  indicador_onu_global: indicador_largo.14-2-1-titulo
 
+definicion: >-
 
-definicion:
+  Valor lógico que indica si se aplican enfoques basados en los ecosistemas para gestionar las zonas marinas.
 
-formula:
+formula: |
 
-desagregacion: 
+  $$EBE^{t} = \begin{cases}  1 & \text{Sí se aplican enfoques basados en los ecosistemas en el año 𝑡} \\ -1 & \text{No se aplican enfoques basados en los ecosistemas en el año 𝑡} \end{cases} $$
 
-periodicidad:  
 
-observaciones:
+desagregacion: >-
 
+observaciones: |
+  La aplicación de un enfoque ecosistémico a la gestión de las zonas marinas se inicia con la entrada en vigor de la Ley 41/2010, de 29 de diciembre, de Protección del Medio Marino, cuya finalidad es garantizar que las actividades humanas en el mar no comprometan la conservación de los ecosistemas marinos. Más información: <a href="https://www.miteco.gob.es/es/costas/temas/proteccion-medio-marino/ordenacion-del-espacio-maritimo.html">Ministerio para la Transición Ecológica y el Reto Demográfico</a>
+
+  Azti ha desarrollado la herramienta de evaluación <a href="https://aztidata.es/EB-MSP/">Ecosystem-based Marine Spatial Planning Assessment tool</a> para evaluar la gestión de los espacios marinos a través de 130 indicadores. Más información <a href="https://www.nature.com/articles/s43247-024-01975-7">aquí</a>
+
+
+periodicidad: FUENTE.FREQ_A
+texto_oceca: FUENTE.oceca
 
 
  # Metadatos mundiales (Descripción del indicador)  
+
 
 justificacion_global: |
   Los océanos son una parte importante del sistema global y cubren más del 70% de 
@@ -33,8 +43,13 @@ justificacion_global: |
 
   Fuente: División de Estadísticas de las Naciones Unidas
 
-dato_global:
+dato_global: >- 
 
-indicador_meta_enlace: >- 
-  <a href="https://unstats.un.org/sdgs/metadata/files/Metadata-14-02-01.pdf">Metadatos 14-2-1.pdf</a> (solo en inglés)
+ 
+comparabilidad: >-
+  El indicador disponible cumple con los metadatos de Naciones Unidas.
+
+indicador_meta_enlace: '<a href="https://unstats.un.org/sdgs/metadata/files/Metadata-14-02-01.pdf">Metadatos 14-2-1.pdf</a> (solo en inglés)'
+
+
 

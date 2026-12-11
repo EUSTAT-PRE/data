@@ -1,7 +1,7 @@
 exploring_data_sources: Explorando fuentes de datos
 overall_reporting_status: Estado del progreso
 reported_online: Disponible
-reporting_status: Informe de seguimiento
+reporting_status: Estadísticas de progreso
 statistics_in_progress: Explorando fuentes
 no_data_available: Datos no disponibles
 not_applicable: No aplicable
@@ -17,22 +17,45 @@ disaggregation_status_by_field: 'Desagregación por %field'
 not_specified: No se especifica
 reported: Informado
 description: |
-  El informe de seguimiento proporciona una descripción general del progreso en la consecución de los Objetivos de Desarrollo Sostenible (ODS) en la Comunidad Autónoma de Euskadi.
-
-  Para saber más sobre el procedimiento para evaluar el progreso, ver <a href="https://sdg.eustat.eus/es/metodologia">Medición del progreso en los Objetivos de Desarrollo Sostenible</a>.
+  El progreso de los indicadores y las metas de la Agenda 2030 se evalúa de forma continua; el resultado de este seguimiento está accesible en la página correspondiente a cada uno de los 17 Objetivos. Este apartado resume los resultados de esa evaluación continua, para describir el avance realizado en la consecución de los Objetivos de Desarrollo Sostenible en la Comunidad Autónoma del País Vasco.
   
-progress_status: <b>Seguimiento</b>
+  Para saber más sobre el procedimiento de evaluación del progreso, ver <a href="BASEURL/es/metodologia/">Medición del progreso en los Objetivos de Desarrollo Sostenible</a>.
+  
+progress_status: <b>Progreso</b>
 progress_not_available: No hay datos
 progress_challenges_remain: Insuficiente
 progress_approaching_target: Moderado
 progress_target_achieved: Objetivo cumplido
-progress_help: ¿Cómo vamos con respecto al objetivo del 2030?
-alcanzado: Meta alcanzada o en vías de alcanzarla
-en_progreso: Progreso razonable, pero es necesario acelerarlo
-retroceso: Estancamiento o retroceso
+progress_help: Medición del progreso en los Objetivos de Desarrollo Sostenible
 no_evaluado: No evaluable
+meta_alcanzada: Meta alcanzada
 territorio: 'Territorio histórico'
 sexo: Sexo
 municipio: Municipio
 europeo: Indicador europeo
-    
+# Categorías de progreso con variante target
+significant_progress_sin_target: Progreso significativo
+significant_progress_mixto: Progreso significativo / Meta alcanzada o en vías de alcanzarla
+significant_progress_con_target: Meta alcanzada o en vías de alcanzarla
+moderate_progress_sin_target: Progreso moderado
+moderate_progress_mixto: Progreso moderado
+moderate_progress_con_target: Progreso moderado hacia la meta
+no_progress_sin_target: Estancamiento
+no_progress_mixto: Estancamiento
+moderate_deterioration_sin_target: Retroceso moderado
+moderate_deterioration_mixto: Retroceso moderado / Progreso insuficiente para alcanzar meta
+moderate_deterioration_con_target: Progreso insuficiente para alcanzar la meta
+significant_deterioration_sin_target: Retroceso significativo
+significant_deterioration_mixto: Retroceso significativo / Retroceso con respecto a la meta
+significant_deterioration_con_target: Retroceso con respecto a la meta
+download_progress_csv: Descargar datos de estadísticas de progreso (.csv)
+print_page: Imprimir estadísticas de progreso
+# Etiquetas del informe de progreso por objetivo (progrestatus-objetivos)
+view_goal: Ver objetivo
+goals_report: Progreso de objetivos
+goals_report_desc: Se presenta el grado de progreso de cada uno de los 17 Objetivos de Desarrollo Sostenible, y haciendo clic en la imagen de cada objetivo se pueden ver los datos de avance de las metas y los indicadores del objetivo.
+indicators_report: Progreso de indicadores
+indicators_report_desc: Se muestra el número de indicadores que se encuentran en los diferentes estados de progreso y permite visualizar datos por objetivos, yendo al detalle.
+targets_report: Progreso de metas
+targets_report_desc: Se muestra el número de metas, de entre las 169 que componen la Agenda 2030, que se encuentran en los diferentes estados de progreso y, yendo al detalle, permite visualizar los datos por objetivo.
+detail_by_goal: Detalle por objetivo

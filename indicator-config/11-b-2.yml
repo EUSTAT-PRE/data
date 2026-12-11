@@ -23,10 +23,16 @@ graph_type: line
 indicator_name: global_indicators.11-b-2-title
 indicator_number: '11.b.2'
 national_geographical_coverage: ''
-page_content: GRAFICO.1-5-4-contenido
+page_content: ''
 permalink: ''
 precision: []
-progress_status: alcanzado
+auto_progress_calculation: true
+progress_calculation_options:
+  - series: SG_DSR_SILS
+    direction: positive
+  - series: EU_DSR_SILS_TH
+    direction: positive
+    limit: 100
 reporting_status: complete
 sort: ''
 sources:

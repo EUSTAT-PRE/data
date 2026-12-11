@@ -26,6 +26,8 @@ Euskadi_Bienestar: Departamento de Bienestar, Juventud y Reto Demográfico
 Euskadi_Movilidad: Departamento de Movilidad Sostenible
 Euskadi_Alimentacion: Departamento de Alimentación, Desarrollo Rural, Agricultura y Pesca
 Euskadi_Justicia: Departamento de Justicia y Derechos Humanos
+Euskadi_Educación: Departamento de Educación
+Euskadi_Autogobierno: Departamento de Gobernanza, Administración Digital y Autogobierno
 Eustat: Eustat-Instituto Vasco de Estadística
 GE: Gobierno de España
 GE_Presidencia: Ministerio de la Presidencia, Justicia y Relaciones con las Cortes
@@ -60,7 +62,7 @@ OCDE: Organización para la Cooperación y Desarrollo Económico (OCDE)
 ONU: Organización de Naciones Unidas (ONU)
 IGN: Instituto Geográfico Nacional
 CSIC: Consejo Superior de Investigaciones Científicas (CSIC)
-
+AZTI: Fundación Azti
 
 
 # OPERACION
@@ -193,6 +195,9 @@ KBA_kba: Key Biodiversity Areas
 ELIKA_xahu: Análisis del Desperdicio Alimentario en la Cadena Agroalimentaria de Euskadi
 INE_icv: Indicadores de calidad de vida
 elankidetza_ataria: Portal de la cooperación pública vasca
+Euskadi_Hezkuntza: Departamento de Educación
+Euskadi_gardena: Portal de Transparencia y Visualización de datos
+
 
 
 # URL
@@ -234,7 +239,7 @@ Eustat_cegf_url: https://es.eustat.eus/estadisticas/tema_237/opt_1/temas.html
 Eustat_cemaf_url: https://es.eustat.eus/estadisticas/tema_217/opt_1/temas.html
 Eustat_iig_url: https://es.eustat.eus/estadisticas/tema_515/opt_0/temas.html
 Eustat_emh_url: https://es.eustat.eus/estadisticas/tema_268/opt_1/temas.html
-Eustat_pra_url: https://es.eustat.eus/estadisticas/tema_57/opt_1/temas.html
+Eustat_pra_url: "https://es.eustat.eus/estadisticas/tema_57/opt_1/temas.html"
 Euskadi_Bienestar_epds_url: https://www.euskadi.eus/encuesta-de-pobreza-y-desigualdades-sociales-epds/web01-s2enple/es/
 Eustat_ept_url: https://es.eustat.eus/estadisticas/tema_77/opt_1/temas.html
 Euskadi_Salud_escav_url: https://www.euskadi.eus/encuesta-salud/inicio/
@@ -328,7 +333,9 @@ INE_icv_url: https://www.ine.es/dynt3/ICV/index.html
 elankidetza_ataria_url: https://euskalankidetza.hegoa.ehu.eus/es/site
 Euskadi_gazte_emantzipazioa_url: https://www.euskadi.eus/planes-proyectos-juventud/web01-a2gazter/es/
 Euskadi_enplegua_url : https://www.euskadi.eus/planes-informes-planificacion-innovacion-empleo/web01-s2enple/es/
-
+Euskadi_Hezkuntza_url: https://www.euskadi.eus/gobierno-vasco/departamento-educacion/
+Euskadi_gardena_url: https://www.gardena.euskadi.eus/inicio/
+AZTI_url: https://www.azti.es
 
 
 
@@ -353,7 +360,9 @@ OMS_logo: '/assets/img/fuentes/OMS.png'
 KBA_logo: '/assets/img/fuentes/KBA.png'
 ELIKA_logo: '/assets/img/fuentes/Elika.png'
 elankidetza_logo: '/assets/img/fuentes/Elankidetza.png'
-  
+AZTI_logo: '/assets/img/fuentes/Azti.png'
+
+ 
 # FRECUENCIA
 
 FREQ_A: Anual

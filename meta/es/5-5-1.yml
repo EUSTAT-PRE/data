@@ -31,6 +31,10 @@ formula: |
 desagregacion: |
   Territorio histórico 
 
+observaciones: |
+
+  El objetivo es que el valor del indicador sea 50%, aunque se considera adecuado si está entre 40 % y 60 %.
+
 periodicidad: FUENTE.FREQ_A
 
 

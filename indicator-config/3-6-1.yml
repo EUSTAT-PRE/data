@@ -35,7 +35,7 @@ indicator_tabs:
   tab_3: ''
   tab_4: ''
 national_geographical_coverage: ''
-page_content: GRAFICO.3-6-1-contenido
+page_content: ''
 permalink: ''
 placeholder: ''
 precision: []
@@ -43,7 +43,10 @@ proxy: ''
 proxy_series: []
 publications: []
 related_indicators: []
-progress_status: progreso
+auto_progress_calculation: true
+progress_calculation_options:
+  - direction: negative
+    target: 1.75
 reporting_status: complete
 sort: ''
 sources:

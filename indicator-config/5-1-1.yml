@@ -23,15 +23,28 @@ graph_type: line
 indicator_name: global_indicators.5-1-1-title
 indicator_number: '5.1.1'
 national_geographical_coverage: ''
-page_content: GRAFICO.5-1-1-contenido
+page_content: ''
 permalink: ''
 precision: []
-progress_status: alcanzado
+auto_progress_calculation: true
+progress_calculation_options:
+  - series: SG_LGL_GENEQLFP
+    direction: positive
+    limit: 100
+  - series: SG_LGL_GENEQVAW
+    direction: positive
+    limit: 100
+  - series: SG_LGL_GENEQEMP
+    direction: positive
+    limit: 100
+  - series: SG_LGL_GENEQMAR
+    direction: positive
+    limit: 100
 reporting_status: complete
 sort: ''
 sources:
   - organisation: FUENTE.GE_Presidencia
-    periodicity: FUENTE.FREQ_A
+    periodicity: FUENTE.FREQ_A2
     logo: FUENTE.GE_logo
 standalone: false
 tags: []

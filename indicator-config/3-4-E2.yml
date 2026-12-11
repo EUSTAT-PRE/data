@@ -32,7 +32,7 @@ indicator_tabs:
   tab_3: ''
   tab_4: ''
 national_geographical_coverage: ''
-page_content: GRAFICO.3-4-E2-contenido
+page_content: ''
 permalink: ''
 placeholder: ''
 precision: []
@@ -40,7 +40,9 @@ proxy: ''
 proxy_series: []
 publications: []
 related_indicators: []
-progress_status: alcanzado
+auto_progress_calculation: true
+progress_calculation_options:
+  - direction: positive
 reporting_status: complete
 sort: ''
 sources:

@@ -23,7 +23,7 @@ graph_type: line
 indicator_name: global_indicators.11-5-2-title
 indicator_number: '11.5.2'
 national_geographical_coverage: ''
-page_content: GRAFICO.11-5-2-contenido
+page_content: ''
 permalink: ''
 placeholder: ''
 precision: []
@@ -31,7 +31,10 @@ proxy: ''
 proxy_series: []
 publications: []
 related_indicators: []
-progress_status: alcanzado
+auto_progress_calculation: true
+progress_calculation_options:
+  - direction: negative
+    limit: 0
 reporting_status: complete
 sort: ''
 sources:

@@ -23,10 +23,17 @@ graph_type: line
 indicator_name: global_indicators.11-a-1-title
 indicator_number: '11.a.1'
 national_geographical_coverage: ''
-page_content: GRAFICO.11-a-1-contenido
+page_content: ''
 permalink: ''
 precision: []
-progress_status: alcanzado
+auto_progress_calculation: true
+progress_calculation_options:
+  - series: EU_CPA_PTP
+    direction: positive
+    limit: 100
+  - series: EU_CPA_PGOU
+    direction: positive
+    limit: 100
 reporting_status: complete
 sort: ''
 sources:

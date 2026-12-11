@@ -31,7 +31,7 @@ indicator_tabs:
   tab_3: ''
   tab_4: ''
 national_geographical_coverage: ''
-page_content: GRAFICO.3-4-E1-contenido
+page_content: ''
 permalink: ''
 placeholder: ''
 precision: []
@@ -39,7 +39,12 @@ proxy: ''
 proxy_series: []
 publications: []
 related_indicators: []
-progress_status: retroceso
+auto_progress_calculation: true
+progress_calculation_options:
+  - series: EU_CNCR_CCR
+    direction: positive
+  - series: EU_CNCR_BCI
+    direction: positive
 reporting_status: complete
 sort: ''
 sources:
